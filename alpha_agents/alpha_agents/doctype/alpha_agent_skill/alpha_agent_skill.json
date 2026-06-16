@@ -1,0 +1,24 @@
+{
+ "actions": [],
+ "creation": "2026-06-15 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": ["enabled", "skill", "channel_account", "brain_override", "priority", "skill_config_json"],
+ "fields": [
+  {"default": "1", "fieldname": "enabled", "fieldtype": "Check", "in_list_view": 1, "label": "Enabled"},
+  {"fieldname": "skill", "fieldtype": "Link", "in_list_view": 1, "label": "Skill", "options": "Alpha Skill", "reqd": 1},
+  {"fieldname": "channel_account", "fieldtype": "Link", "in_list_view": 1, "label": "Channel Account", "options": "Alpha Channel Account"},
+  {"fieldname": "brain_override", "fieldtype": "Link", "label": "Brain Override", "options": "Alpha Brain"},
+  {"default": "0", "fieldname": "priority", "fieldtype": "Int", "in_list_view": 1, "label": "Priority"},
+  {"fieldname": "skill_config_json", "fieldtype": "Code", "label": "Skill Config JSON", "options": "JSON"}
+ ],
+ "istable": 1,
+ "modified": "2026-06-15 00:00:00.000000",
+ "module": "Alpha Agents",
+ "name": "Alpha Agent Skill",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

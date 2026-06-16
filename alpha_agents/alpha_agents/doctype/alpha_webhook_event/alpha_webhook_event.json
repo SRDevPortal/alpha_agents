@@ -1,0 +1,29 @@
+{
+ "actions": [],
+ "creation": "2026-06-15 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": ["status", "source_system", "event_type", "idempotency_key", "erp_connection", "erp_doctype", "erp_document_name", "received_at", "processed_at", "created_task", "payload_json", "last_error"],
+ "fields": [
+  {"default": "Received", "fieldname": "status", "fieldtype": "Select", "in_list_view": 1, "label": "Status", "options": "Received\nProcessed\nFailed"},
+  {"fieldname": "source_system", "fieldtype": "Data", "in_list_view": 1, "label": "Source System"},
+  {"fieldname": "event_type", "fieldtype": "Data", "in_list_view": 1, "label": "Event Type"},
+  {"fieldname": "idempotency_key", "fieldtype": "Data", "in_list_view": 1, "label": "Idempotency Key", "unique": 1},
+  {"fieldname": "erp_connection", "fieldtype": "Link", "label": "ERP Connection", "options": "Alpha ERP Connection"},
+  {"fieldname": "erp_doctype", "fieldtype": "Data", "label": "ERP Doctype"},
+  {"fieldname": "erp_document_name", "fieldtype": "Data", "label": "ERP Document Name"},
+  {"fieldname": "received_at", "fieldtype": "Datetime", "label": "Received At"},
+  {"fieldname": "processed_at", "fieldtype": "Datetime", "label": "Processed At"},
+  {"fieldname": "created_task", "fieldtype": "Link", "label": "Created Task", "options": "Alpha Task"},
+  {"fieldname": "payload_json", "fieldtype": "Code", "label": "Payload JSON", "options": "JSON"},
+  {"fieldname": "last_error", "fieldtype": "Small Text", "label": "Last Error"}
+ ],
+ "modified": "2026-06-15 00:00:00.000000",
+ "module": "Alpha Agents",
+ "name": "Alpha Webhook Event",
+ "indexes": [["source_system", "event_type"], ["erp_doctype", "erp_document_name"], ["erp_connection", "received_at"]],
+ "permissions": [{"create": 1, "delete": 1, "read": 1, "role": "System Manager", "write": 1}, {"create": 1, "delete": 1, "read": 1, "role": "Alpha Agents Manager", "write": 1}, {"read": 1, "role": "Alpha Agents Operator"}],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

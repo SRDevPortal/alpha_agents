@@ -1,0 +1,31 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:skill_key",
+ "creation": "2026-06-15 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": ["enabled", "skill_key", "skill_name", "skill_type", "description", "requires_channel_account", "requires_erp_access", "default_brain", "fallback_brain", "input_schema_json", "skill_config_json"],
+ "fields": [
+  {"default": "1", "fieldname": "enabled", "fieldtype": "Check", "in_list_view": 1, "label": "Enabled"},
+  {"fieldname": "skill_key", "fieldtype": "Data", "in_list_view": 1, "label": "Skill Key", "reqd": 1, "unique": 1},
+  {"fieldname": "skill_name", "fieldtype": "Data", "in_list_view": 1, "label": "Skill Name", "reqd": 1},
+  {"default": "Communication", "fieldname": "skill_type", "fieldtype": "Select", "in_list_view": 1, "label": "Skill Type", "options": "Communication\nERP Action\nUtility\nEscalation"},
+  {"fieldname": "description", "fieldtype": "Small Text", "label": "Description"},
+  {"fieldname": "requires_channel_account", "fieldtype": "Check", "label": "Requires Channel Account"},
+  {"fieldname": "requires_erp_access", "fieldtype": "Check", "label": "Requires ERP Access"},
+  {"fieldname": "default_brain", "fieldtype": "Link", "label": "Default Brain", "options": "Alpha Brain"},
+  {"fieldname": "fallback_brain", "fieldtype": "Link", "label": "Fallback Brain", "options": "Alpha Brain"},
+  {"fieldname": "input_schema_json", "fieldtype": "Code", "label": "Input Schema JSON", "options": "JSON"},
+  {"fieldname": "skill_config_json", "fieldtype": "Code", "label": "Skill Config JSON", "options": "JSON"}
+ ],
+ "modified": "2026-06-15 00:00:00.000000",
+ "module": "Alpha Agents",
+ "name": "Alpha Skill",
+ "naming_rule": "By fieldname",
+ "permissions": [{"create": 1, "delete": 1, "read": 1, "role": "System Manager", "write": 1}, {"create": 1, "delete": 1, "read": 1, "role": "Alpha Agents Manager", "write": 1}, {"read": 1, "role": "Alpha Agents Operator"}],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "skill_name"
+}

@@ -1,0 +1,31 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-15 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": ["enabled", "policy_name", "max_retries", "backoff_type", "initial_delay_seconds", "max_delay_seconds", "retry_on_error_types", "do_not_retry_error_types", "retry_only_in_working_hours", "escalate_after_retries_exhausted", "escalation_skill", "escalation_agent", "notify_email"],
+ "fields": [
+  {"default": "1", "fieldname": "enabled", "fieldtype": "Check", "in_list_view": 1, "label": "Enabled"},
+  {"fieldname": "policy_name", "fieldtype": "Data", "in_list_view": 1, "label": "Policy Name", "reqd": 1},
+  {"default": "3", "fieldname": "max_retries", "fieldtype": "Int", "label": "Max Retries"},
+  {"default": "Exponential", "fieldname": "backoff_type", "fieldtype": "Select", "label": "Backoff Type", "options": "Fixed\nLinear\nExponential"},
+  {"default": "60", "fieldname": "initial_delay_seconds", "fieldtype": "Int", "label": "Initial Delay Seconds"},
+  {"default": "900", "fieldname": "max_delay_seconds", "fieldtype": "Int", "label": "Max Delay Seconds"},
+  {"fieldname": "retry_on_error_types", "fieldtype": "Small Text", "label": "Retry On Error Types"},
+  {"fieldname": "do_not_retry_error_types", "fieldtype": "Small Text", "label": "Do Not Retry Error Types"},
+  {"default": "1", "fieldname": "retry_only_in_working_hours", "fieldtype": "Check", "label": "Retry Only In Working Hours"},
+  {"default": "1", "fieldname": "escalate_after_retries_exhausted", "fieldtype": "Check", "label": "Escalate After Retries Exhausted"},
+  {"fieldname": "escalation_skill", "fieldtype": "Link", "label": "Escalation Skill", "options": "Alpha Skill"},
+  {"fieldname": "escalation_agent", "fieldtype": "Link", "label": "Escalation Agent", "options": "Alpha Agent"},
+  {"fieldname": "notify_email", "fieldtype": "Data", "label": "Notify Email"}
+ ],
+ "modified": "2026-06-15 00:00:00.000000",
+ "module": "Alpha Agents",
+ "name": "Alpha Retry Policy",
+ "permissions": [{"create": 1, "delete": 1, "read": 1, "role": "System Manager", "write": 1}, {"create": 1, "delete": 1, "read": 1, "role": "Alpha Agents Manager", "write": 1}, {"read": 1, "role": "Alpha Agents Operator"}],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "policy_name"
+}

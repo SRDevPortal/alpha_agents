@@ -1,0 +1,26 @@
+{
+ "actions": [],
+ "creation": "2026-06-15 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": ["status", "error_type", "message", "agent", "task", "webhook_event", "source", "requires_human_intervention", "erp_issue", "details_json"],
+ "fields": [
+  {"default": "Open", "fieldname": "status", "fieldtype": "Select", "in_list_view": 1, "label": "Status", "options": "Open\nReported\nResolved\nIgnored"},
+  {"fieldname": "error_type", "fieldtype": "Data", "in_list_view": 1, "label": "Error Type"},
+  {"fieldname": "message", "fieldtype": "Small Text", "in_list_view": 1, "label": "Message"},
+  {"fieldname": "agent", "fieldtype": "Link", "label": "Agent", "options": "Alpha Agent"},
+  {"fieldname": "task", "fieldtype": "Link", "label": "Task", "options": "Alpha Task"},
+  {"fieldname": "webhook_event", "fieldtype": "Link", "label": "Webhook Event", "options": "Alpha Webhook Event"},
+  {"fieldname": "source", "fieldtype": "Data", "label": "Source"},
+  {"fieldname": "requires_human_intervention", "fieldtype": "Check", "label": "Requires Human Intervention"},
+  {"fieldname": "erp_issue", "fieldtype": "Data", "label": "ERP Issue"},
+  {"fieldname": "details_json", "fieldtype": "Code", "label": "Details JSON", "options": "JSON"}
+ ],
+ "modified": "2026-06-15 00:00:00.000000",
+ "module": "Alpha Agents",
+ "name": "Alpha Error Log",
+ "permissions": [{"create": 1, "delete": 1, "read": 1, "role": "System Manager", "write": 1}, {"create": 1, "delete": 1, "read": 1, "role": "Alpha Agents Manager", "write": 1}, {"read": 1, "role": "Alpha Agents Operator", "write": 1}],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,26 @@
+{
+ "actions": [],
+ "creation": "2026-06-15 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": ["status", "task", "agent", "skill", "brain", "started_at", "ended_at", "request_json", "response_json", "error_message"],
+ "fields": [
+  {"default": "Started", "fieldname": "status", "fieldtype": "Select", "in_list_view": 1, "label": "Status", "options": "Started\nSucceeded\nFailed"},
+  {"fieldname": "task", "fieldtype": "Link", "in_list_view": 1, "label": "Task", "options": "Alpha Task", "reqd": 1},
+  {"fieldname": "agent", "fieldtype": "Link", "in_list_view": 1, "label": "Agent", "options": "Alpha Agent"},
+  {"fieldname": "skill", "fieldtype": "Link", "label": "Skill", "options": "Alpha Skill"},
+  {"fieldname": "brain", "fieldtype": "Link", "label": "Brain", "options": "Alpha Brain"},
+  {"fieldname": "started_at", "fieldtype": "Datetime", "label": "Started At"},
+  {"fieldname": "ended_at", "fieldtype": "Datetime", "label": "Ended At"},
+  {"fieldname": "request_json", "fieldtype": "Code", "label": "Request JSON", "options": "JSON"},
+  {"fieldname": "response_json", "fieldtype": "Code", "label": "Response JSON", "options": "JSON"},
+  {"fieldname": "error_message", "fieldtype": "Small Text", "label": "Error Message"}
+ ],
+ "modified": "2026-06-15 00:00:00.000000",
+ "module": "Alpha Agents",
+ "name": "Alpha Task Attempt",
+ "permissions": [{"create": 1, "delete": 1, "read": 1, "role": "System Manager", "write": 1}, {"create": 1, "delete": 1, "read": 1, "role": "Alpha Agents Manager", "write": 1}, {"read": 1, "role": "Alpha Agents Operator"}],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
